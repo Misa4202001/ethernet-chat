@@ -1,5 +1,0 @@
-# Integrity check: a frame with one flipped bit is rejected by the CRC-32 check
-[15:07:24] EtherChat on veth-bob  MAC 02:00:00:00:00:0b  as 'bob'  (EtherType 0x88B5, no IP used)  -- /help for commands
-[15:07:26]   [!] corrupt frame from 02:00:00:00:00:0a dropped (bad CRC)
-[15:07:26] alice (all): intact message
-[15:07:29] bye!
