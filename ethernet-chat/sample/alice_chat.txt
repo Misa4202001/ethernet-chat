@@ -1,0 +1,10 @@
+[15:04:22] EtherChat on veth-alice  MAC 02:00:00:00:00:0a  as 'alice'  (EtherType 0x88B5, no IP used)  -- /help for commands
+[15:04:24] * bob is online (02:00:00:00:00:0b)
+[15:04:25]   bob          02:00:00:00:00:0b
+[15:04:27] me -> everyone: hey bob, this is going over raw Ethernet
+[15:04:28] bob (all): hi alice! no IP addresses anywhere
+[15:04:30] me -> bob: this one is just for you
+[15:04:30]   [ok] delivered seq=2 (ACK in 1.5 ms)
+[15:04:31] bob (direct): got your DM
+[15:04:34] * bob left the chat
+[15:04:35] bye!

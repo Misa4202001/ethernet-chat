@@ -1,0 +1,22 @@
+# simple/send.py output
+###[ Ethernet ]###
+  dst       = ff:ff:ff:ff:ff:ff
+  src       = 02:00:00:00:00:0a
+  type      = 0x88b5
+###[ Raw ]###
+     load      = b'hello LAN'
+
+sent 23 bytes to ff:ff:ff:ff:ff:ff on veth-alice
+###[ Ethernet ]###
+  dst       = 02:00:00:00:00:0b
+  src       = 02:00:00:00:00:0a
+  type      = 0x88b5
+###[ Raw ]###
+     load      = b'hi bob, no IP here'
+
+sent 32 bytes to 02:00:00:00:00:0b on veth-alice
+
+# simple/recv.py output
+listening for EtherType 0x88B5 on veth-bob (Ctrl+C to stop)
+02:00:00:00:00:0a -> ff:ff:ff:ff:ff:ff | 23 bytes | raw=b'hello LAN'... | text='hello LAN'
+02:00:00:00:00:0a -> 02:00:00:00:00:0b | 32 bytes | raw=b'hi bob, no IP here'... | text='hi bob, no IP here'
